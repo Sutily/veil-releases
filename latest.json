@@ -1,7 +1,7 @@
 {
   "version": "1.0.1",
   "url": "https://github.com/Sutily/veil-releases/releases/download/v1.0.1/Veil-Setup-1.0.1.exe",
-  "notes": "Veil 1.0.1: reader mode that never refetches the article, tab search (Ctrl+Shift+A), bookmark folders (exports keep the tree), spellcheck controls, saved logins, vertical tabs, crash recovery, site permissions, safe mode, download guard and update checks. Fixes: reader/article double fetch, bookmark/history writes lost on quit, spellcheck system-default reset, failed bookmark moves. Unsigned build; Windows may warn on first run.",
-  "sha256": "D657D508175EB16127ED66BA68667A3003958AA88A0200980628AC3BDCF13DDF",
+  "notes": "Veil 1.0.1: reader mode that never refetches the article, tab search (Ctrl+Shift+A), bookmark folders (exports keep the tree), spellcheck controls, saved logins, vertical tabs, crash recovery, site permissions, safe mode, download guard and update checks. Fixes: reader/article double fetch, bookmark/history writes lost on quit, spellcheck system-default reset, failed bookmark moves, and a public update feed. Unsigned build; Windows may warn on first run.",
+  "sha256": "1BB0E8E3FB0D07616D0F370386D27DBB550743B2CD650EE442F0083A3FBF3EA8",
   "publishedAt": "2026-12-16"
 }
